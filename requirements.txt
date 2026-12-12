@@ -11,3 +11,4 @@ pytrends
 matplotlib
 seaborn
 nltk
+transformers
