@@ -4,12 +4,10 @@ pandas
 numpy
 yfinance
 praw
-bs4
+beautifulsoup4
 vaderSentiment
-transformers
 plotly
-math
 pytrends
-matplotlib.pyplot
+matplotlib
 seaborn
 nltk
