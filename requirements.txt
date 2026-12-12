@@ -1,1 +1,15 @@
-#Work in Progress
+streamlit
+requests
+pandas
+numpy
+yfinance
+praw
+bs4
+vaderSentiment
+transformers
+plotly
+math
+pytrends
+matplotlib.pyplot
+seaborn
+nltk
