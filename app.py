@@ -60,10 +60,18 @@ else:
         from html import entities
         
 
-        df = pd.read_csv('reddit_wsb.csv')
+        df = pd.read_csv(r'C:\Users\mjali\Sublime\reddit_wsb.csv')
         example = df['title'][50]
         filtered_df = df[df['title'].str.contains(ticker, case=False, na=False)]
 
+
+        max_rows = st.slider(
+            min_val=10
+            max_val=max(10, len(filtered_df))
+            value=min(100, len(filtered_df))
+            step=10
+        )
+        filtered_df = filtered_df.head(max_rows)
         sia = SentimentIntensityAnalyzer()
         res = {}
         
