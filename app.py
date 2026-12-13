@@ -60,7 +60,7 @@ else:
         from html import entities
         
 
-        df = pd.read_csv(r'C:\Users\mjali\Sublime\reddit_wsb.csv')
+        df = pd.read_csv(r'c:\Users\mjali\Sublime\reddit_wsb_small.csv.gz')
         example = df['title'][50]
         filtered_df = df[df['title'].str.contains(ticker, case=False, na=False)]
 
