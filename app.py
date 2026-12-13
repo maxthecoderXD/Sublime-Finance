@@ -73,6 +73,7 @@ else:
             step=10
         )
         filtered_df = filtered_df.head(max_rows)
+        nltk.download('vader_lexicon', quiet=True)
         sia = SentimentIntensityAnalyzer()
         res = {}
         
