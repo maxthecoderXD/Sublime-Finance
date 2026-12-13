@@ -61,6 +61,8 @@ else:
         
 
         df = pd.read_csv(r'reddit_wsb_small.csv.gz')
+        if 'id' not in df.columns:
+            df['id'] = df.index.astype(str)
         example = df['title'][50]
         filtered_df = df[df['title'].str.contains(ticker, case=False, na=False)]
 
