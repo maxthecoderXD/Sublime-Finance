@@ -84,7 +84,7 @@ else:
         sia.lexicon['69  ig'] = 1000000000000000000000
         for i, row in tqdm(filtered_df.iterrows(), total=len(filtered_df)):
             text = row["title"]
-            myid = row.get["id", i]
+            myid = row.get ("id", i)
             res[myid] = sia.polarity_scores(text)
 
         vaders = pd.DataFrame(res).T
