@@ -66,9 +66,9 @@ else:
 
 
         max_rows = st.slider(
-            min_val=10
-            max_val=max(10, len(filtered_df))
-            value=min(100, len(filtered_df))
+            min_val=10,
+            max_val=max(10, len(filtered_df)),
+            value=min(100, len(filtered_df)),
             step=10
         )
         filtered_df = filtered_df.head(max_rows)
