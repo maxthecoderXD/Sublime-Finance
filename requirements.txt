@@ -12,3 +12,4 @@ matplotlib
 seaborn
 nltk
 transformers
+spicy
