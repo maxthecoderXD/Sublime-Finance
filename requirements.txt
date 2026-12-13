@@ -13,3 +13,4 @@ seaborn
 nltk
 transformers
 spicy
+torch
